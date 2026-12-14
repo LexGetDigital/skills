@@ -6,6 +6,14 @@ This repository is the **canonical source**. Every harness projection — `.clau
 
 ## Install
 
+### Script installer (symlinks into your home directory)
+
+```
+git clone https://github.com/LexGetDigital/skills ~/src/skills && ~/src/skills/scripts/install.sh
+```
+
+`scripts/install.sh` symlinks every `skills/<name>/` into `~/.claude/skills`, `~/.agents/skills`, and `~/.openclaw/skills` (override with a colon-separated `SKILLS_TARGETS`). It is idempotent and never touches entries that are not symlinks into this repo. Update with `git pull` in the checkout — the symlinks point at the repo, so they follow. `--dry-run` prints the actions without changing anything; `--uninstall` removes only symlinks that point into this repo.
+
 ### skills.sh (any compatible agent)
 
 ```
@@ -48,6 +56,8 @@ skills/                     # canonical source of every skill
 .claude-plugin/             # Claude Code marketplace + plugin manifests
 vendor/                     # third-party skills, vendored per policy (see vendor/README.md)
 scripts/check.sh            # validation + secret scan (runs in CI)
+scripts/install.sh          # symlink skills into harness dirs (~/.claude, ~/.agents, ~/.openclaw)
+scripts/test-install.sh     # tests for install.sh (run by check.sh)
 AGENTS.md                   # contributor rules for agents
 CLAUDE.md -> AGENTS.md      # symlink
 ```
