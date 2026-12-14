@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "lgd-skills",
+  "description": "Lex Get Digital's curated agent skills for Claude Code",
+  "owner": {
+    "name": "Lex Get Digital LLC"
+  },
+  "plugins": [
+    {
+      "name": "lgd-skills",
+      "description": "LGD's curated, harness-neutral agent skills: verification, review, and workflow skills",
+      "author": {
+        "name": "Lex Get Digital LLC"
+      },
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

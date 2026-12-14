@@ -1,0 +1,7 @@
+{
+  "name": "lgd-skills",
+  "description": "LGD's curated, harness-neutral agent skills (canonical source: repo-root skills/)",
+  "author": {
+    "name": "Lex Get Digital LLC"
+  }
+}
