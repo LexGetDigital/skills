@@ -46,3 +46,5 @@ It validates skill frontmatter (`name` + `description`, name matches directory),
 ## Branch protection
 
 `main` is protected by a ruleset: no deletions, no force pushes, changes land only through a pull request with **1 approving review** (stale approvals are dismissed on new pushes), and the **`check`** status must pass. Nobody bypasses it, bots included. The author of a PR cannot approve it, so worker and reviewer must be different identities.
+
+CI job names `check` and `gitleaks` are required status checks; renaming a job requires updating the ruleset first, otherwise PRs block on "Expected — waiting".

@@ -84,6 +84,14 @@ check_link CLAUDE.md AGENTS.md
 check_link .agents/skills ../skills
 check_link .claude/skills ../skills
 
+echo "== install.sh tests =="
+
+if ./scripts/test-install.sh; then
+  ok "test-install.sh passed"
+else
+  err "test-install.sh failed"
+fi
+
 echo "== secret scan =="
 
 if command -v gitleaks >/dev/null 2>&1; then
