@@ -42,3 +42,7 @@ Before every push or PR, run:
 ```
 
 It validates skill frontmatter (`name` + `description`, name matches directory), presence of `SPEC.md` for every skill, and that the projection symlinks (`CLAUDE.md`, `.agents/skills`, `.claude/skills`) resolve. CI runs the same script on every push and pull request via `.github/workflows/check.yml`.
+
+## Branch protection
+
+`main` is protected by a ruleset: no deletions, no force pushes, changes land only through a pull request with **1 approving review** (stale approvals are dismissed on new pushes), and the **`check`** status must pass. Nobody bypasses it, bots included. The author of a PR cannot approve it, so worker and reviewer must be different identities.
