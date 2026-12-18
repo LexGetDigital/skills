@@ -67,6 +67,9 @@ CLAUDE.md -> AGENTS.md      # symlink
 | Skill | Description |
 | --- | --- |
 | [prove-it-works](skills/prove-it-works/SKILL.md) | Verify claims with runtime evidence against the real artifact, not a green build; report what was verified and what could not be. |
+| [code-quality](skills/code-quality/SKILL.md) | One shared quality bar for code authors and reviewers; more specific repo-local guidance takes precedence. |
+| [change-review](skills/change-review/SKILL.md) | Review a diff against the code-quality standard with explicit coverage, a test-value rubric, severity levels, and a clear verdict. |
+| [pre-work-checks](skills/pre-work-checks/SKILL.md) | Before starting work, look for existing or landed work and batch every open question into a single ask. |
 
 ## Contributing
 
